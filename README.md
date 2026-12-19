@@ -2,7 +2,7 @@
 
 Protótipo de **triagem inicial de relatos jurídicos** feito para o Projeto Integrador.
 
-**Integrantes:** Chrislley Emylly de Oliveira Vilela, Liana Raquel Silva dos Santos Costa e Lucas Samuel Alves Ribeiro.
+**Integrantes:** Chrislley Emylly de Oliveira Vilela e Lucas Samuel Alves Ribeiro.
 
 **Endereço do protótipo no ar:** _(preencher depois do deploy)_
 
